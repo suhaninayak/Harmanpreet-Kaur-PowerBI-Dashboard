@@ -1,0 +1,35 @@
+Match_ID,Year,Date,Season,Format,Competition,Team,Opponent,Venue,City,Home_Away,Innings_No,Batting_Position,Runs,Balls_Faced,Fours,Sixes,Strike_Rate,Dismissal,Not_Out,Fifty,Century,Match_Result,Player_of_Match,Career_Type
+WPL-001,2023,3/4/2023,2022/23,WPL,Women's Premier League,Mumbai Indians,Gujarat Giants,"Dr DY Patil Sports Academy, Mumbai",Navi Mumbai,Neutral,1,4,65,30,14,0,216.67,Caught,No,Yes,No,Won,Yes,WPL
+WPL-002,2023,3/9/2023,2022/23,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"Dr DY Patil Sports Academy, Mumbai",Navi Mumbai,Neutral,2,4,11,8,2,0,137.5,Not Out,Yes,No,No,Won,No,WPL
+WPL-003,2023,3/12/2023,2022/23,WPL,Women's Premier League,Mumbai Indians,UP Warriorz,"Brabourne Stadium, Mumbai",Mumbai,Neutral,2,4,53,33,9,1,160.61,Not Out,Yes,Yes,No,Won,Yes,WPL
+WPL-004,2023,3/14/2023,2022/23,WPL,Women's Premier League,Mumbai Indians,Gujarat Giants,"Brabourne Stadium, Mumbai",Mumbai,Neutral,1,4,51,30,7,2,170.0,Caught,No,Yes,No,Won,Yes,WPL
+WPL-005,2023,3/18/2023,2022/23,WPL,Women's Premier League,Mumbai Indians,UP Warriorz,"Dr DY Patil Sports Academy, Mumbai",Navi Mumbai,Neutral,1,4,25,22,3,0,113.64,Caught,No,No,No,Lost,No,WPL
+WPL-006,2023,3/20/2023,2022/23,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"Dr DY Patil Sports Academy, Mumbai",Navi Mumbai,Neutral,1,4,23,26,3,0,88.46,Caught,No,No,No,Lost,No,WPL
+WPL-007,2023,3/21/2023,2022/23,WPL,Women's Premier League,Mumbai Indians,Royal Challengers Bangalore,"Dr DY Patil Sports Academy, Mumbai",Navi Mumbai,Neutral,2,4,2,5,0,0,40.0,Bowled,No,No,No,Won,No,WPL
+WPL-008,2023,3/24/2023,2022/23,WPL,Women's Premier League,Mumbai Indians,UP Warriorz,"Dr DY Patil Sports Academy, Mumbai",Navi Mumbai,Neutral,1,4,14,15,1,0,93.33,Bowled,No,No,No,Won,No,WPL
+WPL-009,2023,3/26/2023,2022/23,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"Brabourne Stadium, Mumbai",Mumbai,Neutral,2,4,37,39,5,0,94.87,Run Out,No,No,No,Won,No,WPL
+WPL-010,2024,2/23/2024,2023/24,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Neutral,2,4,55,34,7,1,161.76,Caught,No,Yes,No,Won,Yes,WPL
+WPL-011,2024,2/25/2024,2023/24,WPL,Women's Premier League,Mumbai Indians,Gujarat Giants,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Neutral,2,4,46,41,5,1,112.2,Not Out,Yes,No,No,Won,No,WPL
+WPL-012,2024,3/5/2024,2023/24,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"Arun Jaitley Stadium, Delhi",Delhi,Neutral,2,4,6,6,1,0,100.0,Caught,No,No,No,Lost,No,WPL
+WPL-013,2024,3/7/2024,2023/24,WPL,Women's Premier League,Mumbai Indians,UP Warriorz,"Arun Jaitley Stadium, Delhi",Delhi,Neutral,1,4,33,30,3,1,110.0,Bowled,No,No,No,Won,No,WPL
+WPL-014,2024,3/9/2024,2023/24,WPL,Women's Premier League,Mumbai Indians,Gujarat Giants,"Arun Jaitley Stadium, Delhi",Delhi,Neutral,2,4,95,48,10,5,197.92,Not Out,Yes,Yes,No,Won,Yes,WPL
+WPL-015,2024,3/12/2024,2023/24,WPL,Women's Premier League,Mumbai Indians,Royal Challengers Bangalore,"Arun Jaitley Stadium, Delhi",Delhi,Neutral,1,4,0,1,0,0,0.0,Bowled,No,No,No,Lost,No,WPL
+WPL-016,2024,3/15/2024,2023/24,WPL,Women's Premier League,Mumbai Indians,Royal Challengers Bangalore,"Arun Jaitley Stadium, Delhi",Delhi,Neutral,2,4,33,30,4,0,110.0,Caught,No,No,No,Lost,No,WPL
+WPL-017,2025,2/15/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"Kotambi Stadium, Vadodara",Vadodara,Neutral,1,4,42,22,4,3,190.91,Caught,No,No,No,Lost,No,WPL
+WPL-018,2025,2/18/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,Gujarat Giants,"Kotambi Stadium, Vadodara",Vadodara,Neutral,2,4,4,2,1,0,200.0,LBW,No,No,No,Won,No,WPL
+WPL-019,2025,2/21/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,Royal Challengers Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Neutral,2,4,50,38,8,1,131.58,Caught,No,Yes,No,Won,No,WPL
+WPL-020,2025,2/26/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,UP Warriorz,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Neutral,2,4,4,1,1,0,400.0,Not Out,Yes,No,No,Won,No,WPL
+WPL-021,2025,2/28/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Neutral,1,4,22,16,2,1,137.5,LBW,No,No,No,Lost,No,WPL
+WPL-022,2025,3/6/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,UP Warriorz,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Neutral,2,4,4,9,0,0,44.44,Caught,No,No,No,Won,No,WPL
+WPL-023,2025,3/10/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,Gujarat Giants,"Brabourne Stadium, Mumbai",Mumbai,Neutral,1,4,54,33,9,0,163.64,Caught,No,Yes,No,Won,Yes,WPL
+WPL-024,2025,3/11/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,Royal Challengers Bengaluru,"Brabourne Stadium, Mumbai",Mumbai,Neutral,2,4,20,18,2,0,111.11,Caught,No,No,No,Lost,No,WPL
+WPL-025,2025,3/13/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,Gujarat Giants,"Brabourne Stadium, Mumbai",Mumbai,Neutral,1,4,36,12,2,4,300.0,Run Out,No,No,No,Won,No,WPL
+WPL-026,2025,3/15/2025,2024/25,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"Brabourne Stadium, Mumbai",Mumbai,Neutral,1,4,66,44,9,2,150.0,Caught,No,Yes,No,Won,Yes,WPL
+WPL-027,2026,1/9/2026,2025/26,WPL,Women's Premier League,Mumbai Indians,Royal Challengers Bengaluru,"Dr DY Patil Sports Academy, Navi Mumbai",Navi Mumbai,Neutral,1,4,20,17,1,1,117.65,Caught,No,No,No,Lost,No,WPL
+WPL-028,2026,1/10/2026,2025/26,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"Dr DY Patil Sports Academy, Navi Mumbai",Navi Mumbai,Neutral,1,4,74,42,8,3,176.19,Not Out,Yes,Yes,No,Won,Yes,WPL
+WPL-029,2026,1/13/2026,2025/26,WPL,Women's Premier League,Mumbai Indians,Gujarat Giants,"Dr DY Patil Sports Academy, Navi Mumbai",Navi Mumbai,Neutral,2,4,71,43,7,2,165.12,Not Out,Yes,Yes,No,Won,Yes,WPL
+WPL-030,2026,1/15/2026,2025/26,WPL,Women's Premier League,Mumbai Indians,UP Warriorz,"Dr DY Patil Sports Academy, Navi Mumbai",Navi Mumbai,Neutral,1,4,16,11,1,1,145.45,Caught,No,No,No,Lost,No,WPL
+WPL-031,2026,1/17/2026,2025/26,WPL,Women's Premier League,Mumbai Indians,UP Warriorz,"Dr DY Patil Sports Academy, Navi Mumbai",Navi Mumbai,Neutral,2,4,18,21,2,1,85.71,Caught,No,No,No,Lost,No,WPL
+WPL-032,2026,1/20/2026,2025/26,WPL,Women's Premier League,Mumbai Indians,Delhi Capitals,"Kotambi Stadium, Vadodara",Vadodara,Neutral,1,4,41,33,7,0,124.24,Caught,No,No,No,Lost,No,WPL
+WPL-033,2026,1/26/2026,2025/26,WPL,Women's Premier League,Mumbai Indians,Royal Challengers Bengaluru,"Kotambi Stadium, Vadodara",Vadodara,Neutral,1,4,20,12,2,1,166.67,Caught,No,No,No,Won,No,WPL
+WPL-034,2026,1/30/2026,2025/26,WPL,Women's Premier League,Mumbai Indians,Gujarat Giants,"Kotambi Stadium, Vadodara",Vadodara,Neutral,2,4,82,48,8,4,170.83,Not Out,Yes,Yes,No,Lost,No,WPL
