@@ -52,8 +52,9 @@ The project uses a star-schema-oriented model with International and WPL career 
 
 ## Dashboard
 
-![cric dashboard](screenshots/Screenshot 2026-08-25 222320.png)
-![cric dashboard](screenshots/Screenshot 2026-08-25 222452.png)
+![Harmanpreet Kaur Batting Dashboard](screenshots/dashboard_batting.png)
+
+![Harmanpreet Kaur Bowling Dashboard](screenshots/dashboard_bowling.png)
 
 ## Key Insights
 
